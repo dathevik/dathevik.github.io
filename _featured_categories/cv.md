@@ -5,7 +5,7 @@ permalink: /cv/
 # Shown under the intro below. Update this whenever the PDF is replaced.
 # It is kept by hand on purpose: the file's own timestamp is reset by the
 # checkout step on every CI build, so it would always read as the deploy date.
-cv_updated: 2026-10-01
+cv_updated: 2026-12-12
 ---
 
 <!-- No "# CV" heading here: the page title above is already rendered as the
