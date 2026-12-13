@@ -19,8 +19,6 @@ image_dnd: /personal/dnd.jpeg
 caption_dnd: "Playing Dungeons and Dragons"
 image_boardgames: /personal/bg.jpeg
 caption_boardgames: "Twilight Imperium, one of the most epic board games I have played"
-image_cooking: /personal/cook_book.jpeg
-caption_cooking: "Swiss cooking workshop"
 ---
 
 <p class="intro">A bit about me beyond the science nerdy stuff: what I am passionate about and what I like doing.</p>
@@ -88,13 +86,6 @@ caption_cooking: "Swiss cooking workshop"
             allowfullscreen
             allow="fullscreen"></iframe>
   </div>
-
-  <div class="photo-row photo-row--single">
-    <figure>
-      <img src="{{ page.image_cooking }}" alt="Swiss cooking workshop">
-      <figcaption>{{ page.caption_cooking }}</figcaption>
-    </figure>
-  </div>
 </div>
 
 <style>
@@ -155,12 +146,6 @@ caption_cooking: "Swiss cooking workshop"
     max-width: 22rem;
   }
 
-  /* Matches the combined width of a two-photo row: 22rem + 1rem gap + 22rem */
-  .photo-row--single figure {
-    flex: 0 1 45rem;
-    max-width: 45rem;
-  }
-
   /* Photos in a row share one aspect ratio so they end up exactly the same
      height. Without this they kept their own proportions, and a slightly
      squarer picture (singing.jpg is 772x960, against 1204x1600 beside it) came
@@ -184,8 +169,7 @@ caption_cooking: "Swiss cooking workshop"
     height: auto;
   }
 
-  .photo-row--landscape img,
-  .photo-row--single img {
+  .photo-row--landscape img {
     aspect-ratio: 4 / 3;
     height: auto;
   }
