@@ -76,7 +76,18 @@ caption_cooking: "Swiss cooking workshop"
     </figure>
   </div>
 
-  <p>I also organize cooking workshops with friends, each session dedicated to a different country's cuisine. So far: Armenia, Slovakia, Brazil, India, Chile, the UK and the US, with many more to come. I collect the recipes and stories into a cookbook of my own, which you can check out <a href="https://canva.link/8d5nhs9t9ccwjdj" target="_blank">here</a>.</p>
+  <p>I also organize cooking workshops with friends, each session dedicated to a different country's cuisine. So far: Armenia, Slovakia, Brazil, India, Chile, the UK and the US, with many more to come. I collect the recipes and stories into a cookbook of my own, which you can flip through below, or open <a href="https://canva.link/wltip6o6awiaf55" target="_blank" rel="noopener">full screen</a>.</p>
+
+  <!-- Canva embed, not a self-hosted PDF: the design is 123 MB exported and would
+       have to be re-exported by hand after every edit. The ?embed URL is the
+       permanent form of the canva.link short link in the paragraph above. -->
+  <div class="cookbook-embed">
+    <iframe src="https://www.canva.com/design/DAGulN2Dva8/qt9VUQw361mcPmmgWuNRpg/view?embed"
+            title="Cookbook UDP"
+            loading="lazy"
+            allowfullscreen
+            allow="fullscreen"></iframe>
+  </div>
 
   <div class="photo-row photo-row--single">
     <figure>
@@ -185,5 +196,28 @@ caption_cooking: "Swiss cooking workshop"
     font-style: italic;
     font-size: 0.8em;
     line-height: 1.3;
+  }
+
+  /* The cookbook pages are portrait (1057.5 x 1687.5), so the box is sized by
+     that ratio. The 47vh cap is the same thing read the other way round: it
+     keeps the embed under roughly 75vh tall, so a whole page fits on screen
+     without scrolling. */
+  .cookbook-embed {
+    position: relative;
+    width: 100%;
+    max-width: min(34rem, 47vh);
+    margin: 1.25rem auto 1.5rem;
+    aspect-ratio: 1057.5 / 1687.5;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(25, 55, 71, 0.18);
+  }
+
+  .cookbook-embed iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
   }
 </style>
